@@ -1,0 +1,4 @@
+Comment,label,Sentiment
+This is amazing work!,non-toxic,positive
+"I hate this video, it's stupid.",toxic,negative
+"Very useful, thank you!",non-toxic,positive
