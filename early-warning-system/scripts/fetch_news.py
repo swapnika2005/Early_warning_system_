@@ -7,7 +7,7 @@ from datetime import datetime
 os.makedirs("data", exist_ok=True)
 
 # Example: Fetch from NewsAPI (replace with your API key)
-API_KEY = "1c147c5699f34765a6cc7ca290eedcbb"
+API_KEY = "your APIKEY"
 QUERY = "early warning system"
 
 url = f"https://newsapi.org/v2/everything?q={QUERY}&language=en&sortBy=publishedAt&apiKey={API_KEY}"
