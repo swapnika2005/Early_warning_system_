@@ -9,7 +9,7 @@ from googleapiclient.discovery import build
 # ===============================
 # 🔑 SETUP
 # ===============================
-API_KEY = "AIzaSyBAc5nAeQMUtwBM0o-c5tK60qXK3COLlMo"  # <-- Replace with your YouTube API key
+API_KEY = "your API Key"  # <-- Replace with your YouTube API key
 youtube = build("youtube", "v3", developerKey=API_KEY)
 
 # Page Configuration
